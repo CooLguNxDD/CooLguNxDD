@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="110" viewBox="0 0 240 110" role="img" aria-labelledby="ai-cat-title ai-cat-desc">
-  <!-- theme: mocha/green -->
+  <!-- theme: macchiato/violet -->
   <title id="ai-cat-title">Fish Catcher</title>
   <desc id="ai-cat-desc">Orange cat pouncing to catch a leaping fish.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1e1e2e"/>
-      <stop offset="100%" stop-color="#181825"/>
+      <stop offset="0%" stop-color="#24273a"/>
+      <stop offset="100%" stop-color="#1e2030"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#a6e3a1"/>
-      <stop offset="100%" stop-color="#94e2d5"/>
+      <stop offset="0%" stop-color="#863bff"/>
+      <stop offset="100%" stop-color="#47bfff"/>
     </linearGradient>
     <style>
       .anim { will-change: transform, opacity; }
@@ -165,53 +165,75 @@
     </clipPath>
   </defs>
 
-  <rect x="0.5" y="0.5" width="239" height="109" rx="12" fill="url(#bg)" stroke="#45475a" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="239" height="109" rx="12" fill="url(#bg)" stroke="#494d64" stroke-width="1"/>
   <rect x="0" y="0" width="5" height="110" fill="url(#accent)" clip-path="url(#ai-cat-clip)"/>
 
-  <!-- breed: siamese pose: box -->
-  <rect x="164" y="10" width="60" height="17" rx="8.5" fill="#94e2d5" fill-opacity="0.14" stroke="#94e2d5" stroke-opacity="0.55"/>
-  <text x="194" y="21.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#94e2d5">CATCHING</text>
+  <!-- breed: siamese pose: fish_catch -->
+  <rect x="164" y="10" width="60" height="17" rx="8.5" fill="#47bfff" fill-opacity="0.14" stroke="#47bfff" stroke-opacity="0.55"/>
+  <text x="194" y="21.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#7ee0ff">CATCHING</text>
 
   <g transform="translate(76, 68) scale(1, 1) scale(0.94)">
-  <ellipse cx="0" cy="24" rx="25" ry="3.6" fill="#000000" fill-opacity="0.24"/>
-  <g transform="translate(22, 10)">
-    <g class="anim cat-tail">
-      <path d="M0,0 C9,-3 14,-15 9,-24 C7,-27 3,-25 4,-20 C6,-13 2,-5 -3,-1 Z" fill="#dfd0b8" stroke="#9c856e" stroke-width="1"/>
-    </g>
+  <ellipse cx="-6" cy="22" rx="22" ry="3.5" fill="#000000" fill-opacity="0.24"/>
+  <ellipse cx="68" cy="22" rx="24" ry="5" fill="#47bfff" fill-opacity="0.16" stroke="#7ee0ff" stroke-opacity="0.4" stroke-width="0.9"/>
+  <g class="anim splash-pop">
+    <circle cx="54" cy="13" r="2.0" fill="#7ee0ff"/><circle cx="78" cy="11" r="1.8" fill="#47bfff"/><circle cx="66" cy="8" r="1.5" fill="#d7c2ff"/>
   </g>
-  <g class="anim box-bob">
-    <path d="M-14,-19 L-17,-35 C-17,-37 -14,-38 -12,-36 L-2,-26 Z" fill="#f3e8d6" stroke="#9c856e" stroke-width="1.1" stroke-linejoin="round"/>
-    <path d="M-12.5,-21 L-14.5,-32 L-5.5,-25 Z" fill="#6b5046"/>
-    <g transform="translate(11, -22)">
-      <g class="anim cat-ear">
-        <path d="M-8,-4 L2,-14 C4,-16 7,-15 7,-13 L4,4 Z" fill="#f3e8d6" stroke="#9c856e" stroke-width="1.1" stroke-linejoin="round"/>
-        <path d="M-5,-3 L4,-9 L2,2 Z" fill="#6b5046"/>
+  <g transform="translate(66, 12)">
+    <g class="anim catch-fish">
+      <g transform="rotate(-22)">
+        <polygon points="-7,0 -14,-4.5 -12,0 -14,4.5" fill="#7ee0ff"/>
+        <ellipse cx="1" cy="0" rx="10" ry="5.2" fill="#47bfff" stroke="#7ee0ff" stroke-width="0.8"/>
+        <circle cx="6" cy="-1.2" r="1.2" fill="#14111f"/>
+        <circle cx="6.4" cy="-1.6" r="0.45" fill="#ffffff"/>
       </g>
     </g>
-    <path d="M-17,-12 C-17,-22 -10,-28 0,-28 C10,-28 17,-22 17,-12 C18,-2 12,3 0,3 C-12,3 -18,-2 -17,-12 Z" fill="#f3e8d6" stroke="#9c856e" stroke-width="1.15"/>
-    <g transform="translate(0, -13) scale(0.9)"><ellipse cx="0" cy="4.5" rx="10" ry="7.5" fill="#4c372f" opacity="0.88"/></g>
-    <ellipse cx="-10" cy="-7" rx="3" ry="1.6" fill="#e8a598" fill-opacity="0.38"/>
-    <ellipse cx="10" cy="-7" rx="3" ry="1.6" fill="#e8a598" fill-opacity="0.38"/>
-    <g class="anim cat-blink">
-      <ellipse cx="-6.5" cy="-13" rx="3.2" ry="3.8" fill="#5ec8ff"/>
-      <ellipse cx="-6.5" cy="-13" rx="1.7" ry="2.7" fill="#161225"/>
-      <circle cx="-5.4" cy="-14.3" r="1.1" fill="#ffffff"/>
-      <ellipse cx="6.5" cy="-13" rx="3.2" ry="3.8" fill="#5ec8ff"/>
-      <ellipse cx="6.5" cy="-13" rx="1.7" ry="2.7" fill="#161225"/>
-      <circle cx="7.6" cy="-14.3" r="1.1" fill="#ffffff"/>
+  </g>
+  <g class="anim catch-hop">
+    <g transform="translate(-22, 6)">
+      <g class="anim cat-tail">
+        <path d="M0,0 C-12,-4 -18,-18 -11,-27 C-7,-30 -3,-27 -5,-22 C-8,-15 -3,-6 2,-2 Z" fill="#dfd0b8" stroke="#9c856e" stroke-width="1"/>
+      </g>
     </g>
-    <polygon points="-1.6,-8.5 1.6,-8.5 0,-6.5" fill="#4c372f"/>
-    <path d="M-3,-5.2 Q-1.5,-3.5 0,-5.5 Q1.5,-3.5 3,-5.2" fill="none" stroke="#4c372f" stroke-width="1.3" stroke-linecap="round"/>
-    <g stroke="#dfd0b8" stroke-width="0.85" stroke-linecap="round" fill="none">
-      <path d="M-11,-8.5 L-19,-9"/><path d="M-11,-6.5 L-20,-5.5"/>
-      <path d="M11,-8.5 L19,-9"/><path d="M11,-6.5 L20,-5.5"/>
+    <path d="M-22,18 C-23,4 -14,-2 -2,0 C8,2 14,10 12,20 L-19,20 Z" fill="#f3e8d6" stroke="#9c856e" stroke-width="1.1"/>
+    <g transform="translate(-6, 9) scale(0.85, 0.72)"></g>
+    <ellipse cx="-13" cy="20" rx="5.2" ry="3" fill="#faf3e8" stroke="#9c856e" stroke-width="0.9"/>
+    <ellipse cx="5" cy="20" rx="5.2" ry="3" fill="#faf3e8" stroke="#9c856e" stroke-width="0.9"/>
+    <g transform="translate(11, 2)">
+      <g class="anim catch-paw">
+        <ellipse cx="10" cy="-5" rx="7.2" ry="3.8" fill="#faf3e8" stroke="#9c856e" stroke-width="1"/>
+      </g>
+    </g>
+    <g class="anim cat-head">
+      <path d="M-3,-17 L-5,-32 C-5,-34 -2,-34 0,-32 L6,-22 Z" fill="#f3e8d6" stroke="#9c856e" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M-1.5,-19 L-2.5,-29 L4,-21 Z" fill="#6b5046"/>
+      <g transform="translate(15, -21)">
+        <g class="anim cat-ear">
+          <path d="M-5,-1 L3,-12 C5,-13 7,-12 7,-10 L4,4 Z" fill="#f3e8d6" stroke="#9c856e" stroke-width="1" stroke-linejoin="round"/>
+          <path d="M-3,-1 L4,-8 L2.5,2 Z" fill="#6b5046"/>
+        </g>
+      </g>
+      <ellipse cx="8" cy="-11" rx="14.5" ry="12.2" fill="#f3e8d6" stroke="#9c856e" stroke-width="1.1"/>
+      <g transform="translate(8, -11) scale(0.75)"><ellipse cx="0" cy="4.5" rx="10" ry="7.5" fill="#4c372f" opacity="0.88"/></g>
+      <ellipse cx="0.5" cy="-7" rx="2.6" ry="1.4" fill="#e8a598" fill-opacity="0.38"/>
+      <ellipse cx="16" cy="-7" rx="2.6" ry="1.4" fill="#e8a598" fill-opacity="0.38"/>
+      <g class="anim cat-blink">
+        <ellipse cx="4" cy="-11.5" rx="3.2" ry="3.7" fill="#5ec8ff"/>
+        <ellipse cx="14" cy="-11.5" rx="3.2" ry="3.7" fill="#5ec8ff"/>
+        <g class="anim cat-pupils">
+          <ellipse cx="4" cy="-11.5" rx="1.5" ry="2.6" fill="#161225"/>
+          <circle cx="5" cy="-12.7" r="1.05" fill="#ffffff"/>
+          <ellipse cx="14" cy="-11.5" rx="1.5" ry="2.6" fill="#161225"/>
+          <circle cx="15" cy="-12.7" r="1.05" fill="#ffffff"/>
+        </g>
+      </g>
+      <polygon points="7.5,-8 10.5,-8 9,-6.3" fill="#4c372f"/>
+      <path d="M6,-5.1 Q7.5,-3.6 9,-5.2 Q10.5,-3.6 12,-5.1" fill="none" stroke="#4c372f" stroke-width="1.25" stroke-linecap="round"/>
+      <g stroke="#dfd0b8" stroke-width="0.8" stroke-linecap="round" fill="none">
+        <path d="M-1,-8 L-7,-9"/><path d="M-1,-6 L-7,-5.5"/>
+        <path d="M17,-8 L23,-9"/><path d="M17,-6 L23,-5.5"/>
+      </g>
     </g>
   </g>
-  <rect x="-23" y="1" width="46" height="22" rx="2.5" fill="#c69c6d" stroke="#8c6239" stroke-width="1.2"/>
-  <polygon points="-23,1 -28,-6 18,-6 23,1" fill="#d7b384" stroke="#8c6239" stroke-width="1.1" stroke-linejoin="round"/>
-  <rect x="-10" y="6" width="20" height="7" rx="1.5" fill="#8c6239" fill-opacity="0.35"/>
-  <ellipse cx="-11" cy="1" rx="5" ry="3.2" fill="#faf3e8" stroke="#9c856e" stroke-width="0.95"/>
-  <ellipse cx="11" cy="1" rx="5" ry="3.2" fill="#faf3e8" stroke="#9c856e" stroke-width="0.95"/>
   </g>
 
 </svg>
