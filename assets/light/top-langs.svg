@@ -30,9 +30,9 @@
 
   <rect x="24" y="50" width="332" height="10" rx="5" fill="#dce0e8"/>
   <g clip-path="url(#bar-clip)">
-    <rect x="24.00" y="50" width="153.33" height="10" fill="#3572a5"/>
-    <rect x="177.33" y="50" width="76.95" height="10" fill="#7355dd"/>
-    <rect x="254.28" y="50" width="64.14" height="10" fill="#3178c6"/>
+    <rect x="24.00" y="50" width="153.32" height="10" fill="#3572a5"/>
+    <rect x="177.32" y="50" width="76.95" height="10" fill="#7355dd"/>
+    <rect x="254.27" y="50" width="64.15" height="10" fill="#3178c6"/>
     <rect x="318.43" y="50" width="24.92" height="10" fill="#f34b7d"/>
     <rect x="343.35" y="50" width="5.20" height="10" fill="#8b9bb4"/>
     <rect x="348.55" y="50" width="3.17" height="10" fill="#f1e05a"/>
